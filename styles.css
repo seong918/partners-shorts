@@ -27,9 +27,8 @@ button:disabled, input:disabled, select:disabled, [aria-disabled='true'] { curso
 h1, h2, h3 { font-style: normal; font-weight: 700; overflow-wrap: anywhere; min-width: 0; }
 h1 { font-size: var(--text-display); line-height: 1.2; margin: 0 0 var(--space-md); letter-spacing: -.04em; }
 .intro p { color: var(--color-muted); margin: 0; max-width: 65ch; }
-.disclosure { display: flex; flex-basis: 100%; flex-direction: column; gap: var(--space-xs); border-block: var(--rule-hair) solid var(--color-rule); padding-block: var(--space-md); font-size: var(--text-sm); color: var(--color-ink); }
-.disclosure strong { color: var(--color-accent); white-space: nowrap; }
-.disclosure p { margin: 0; max-width: 75ch; }
+/* 제휴 고지: 페이지 맨 위, 작은 글씨·보조 색(본문보다 덜 눈에 띄되 읽을 수 있는 대비 유지) */
+.disclosure { margin: 0; padding-block: var(--space-sm); font-size: 0.75rem; line-height: 1.5; color: var(--color-muted); }
 .find-bar { display: grid; gap: var(--space-md); padding-block: var(--space-xl); }
 label { display: block; font-size: var(--text-sm); }
 .search-box { display: flex; margin-top: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-sm); background: var(--color-paper); }
@@ -66,7 +65,7 @@ select { display: block; margin-top: var(--space-sm); padding: var(--space-sm) v
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-md); margin-top: var(--space-2xl); padding-block: var(--space-lg) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
 footer p { margin: 0; }
 footer a { display: inline-flex; align-items: center; }
-@media (min-width: 40rem) { .find-bar { grid-template-columns: minmax(0, 1fr) 200px; } .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } .disclosure { flex-direction: row; gap: var(--space-lg); } }
+@media (min-width: 40rem) { .find-bar { grid-template-columns: minmax(0, 1fr) 200px; } .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 60rem) { .products { grid-template-columns: repeat(3, minmax(0, 1fr)); } .intro { padding-block: var(--space-2xl) var(--space-3xl); } }
 @media (hover: hover) { button:hover, input:hover, select:hover { background: var(--color-surface); color: var(--color-ink); } a:hover { color: var(--color-accent); text-decoration: underline; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; transform: none !important; } }
