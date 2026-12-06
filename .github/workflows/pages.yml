@@ -26,7 +26,7 @@ jobs:
           import hashlib, json, pathlib, re, shutil
           from urllib.parse import unquote
           root = pathlib.Path('.')
-          names = ['index.html', 'tokens.css', 'styles.css', 'app.js', 'products.json', '.nojekyll']
+          names = ['index.html', 'privacy.html', 'terms.html', 'tokens.css', 'styles.css', 'app.js', 'products.json', '.nojekyll']
           images = list(root.glob('assets/*.jpg'))
           assert all(re.fullmatch(r'[a-f0-9]{64}\.jpg', p.name) and not p.is_symlink() for p in images)
           allowed = set(names + ['README.md', '.gitignore', '.github/workflows/pages.yml'] + [str(p) for p in images])
